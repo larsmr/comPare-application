@@ -92,14 +92,6 @@ If you run `pnpm dev` from `apps/web` only the frontend starts; login and API ca
 4. Participants attach their activity (PUT `/api/v1/competitions/:id/attach-activity/:activityId`)
 5. Open the competition page: `/dashboard/competitions/:id`
 
-## Commercial Segments
-
-| Segment | Plan | Price |
-|---------|------|-------|
-| Mosjonister | EVENT | 50–200 kr per participant |
-| Clubs/Teams | PRO | 149 kr/mo |
-| Enterprise | TEAM | 499 kr/mo |
-
 ## Tech Stack
 
 **Frontend:** Next.js 14, TypeScript, Tailwind CSS, Mapbox GL JS, Zustand, Framer Motion
